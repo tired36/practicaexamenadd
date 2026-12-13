@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca>
+    <libro isbn="978-84-01" prestado="no">
+        <titulo>Don Quijote de la Mancha</titulo>
+        <autor>Miguel de Cervantes</autor>
+        <anio>1605</anio>
+        <paginas>1376</paginas>
+    </libro>
+    <libro isbn="978-84-02" prestado="si">
+        <titulo>Cien años de soledad</titulo>
+        <autor>Gabriel García Márquez</autor>
+        <anio>1967</anio>
+        <paginas>471</paginas>
+    </libro>
+    <libro isbn="978-84-03" prestado="no">
+        <titulo>La casa de Bernarda Alba</titulo>
+        <autor>Federico García Lorca</autor>
+        <anio>1936</anio>
+        <paginas>120</paginas>
+    </libro>
+    <libro isbn="978-84-04" prestado="no">
+        <titulo>Bodas de sangre</titulo>
+        <autor>Federico García Lorca</autor>
+        <anio>1933</anio>
+        <paginas>96</paginas>
+    </libro>
+    <libro isbn="978-84-05" prestado="si">
+        <titulo>El Hobbit</titulo>
+        <autor>J.R.R. Tolkien</autor>
+        <anio>1937</anio>
+        <paginas>310</paginas>
+    </libro>
+</biblioteca>

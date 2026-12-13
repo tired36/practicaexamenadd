@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pedidos>
+    <pedido id="P1">
+        <cliente><nombre>Ana</nombre></cliente>
+        <linea><nombre>Ratón</nombre><cantidad>2</cantidad></linea>
+        <linea><nombre>Teclado</nombre><cantidad>1</cantidad></linea>
+    </pedido>
+    <pedido id="P2">
+        <cliente><nombre>Luis</nombre></cliente>
+        <linea><nombre>Monitor</nombre><cantidad>3</cantidad></linea>
+    </pedido>
+    <pedido id="P3">
+        <cliente><nombre>Marta</nombre></cliente>
+        <linea><nombre>Cable HDMI</nombre><cantidad>4</cantidad></linea>
+        <linea><nombre>Ratón</nombre><cantidad>1</cantidad></linea>
+        <linea><nombre>Alfombrilla</nombre><cantidad>2</cantidad></linea>
+    </pedido>
+</pedidos>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tienda>
+    <categoria nombre="Informática">
+        <producto id="1" precio="650.00">
+            <nombre>Portátil Lenovo</nombre>
+            <stock>10</stock>
+        </producto>
+        <producto id="2" precio="25.50">
+            <nombre>Ratón Logitech</nombre>
+            <stock>50</stock>
+        </producto>
+    </categoria>
+    <categoria nombre="Hogar">
+        <producto id="3" precio="150.00">
+            <nombre>Silla Gaming</nombre>
+            <stock>8</stock>
+        </producto>
+        <producto id="4" precio="19.95">
+            <nombre>Lámpara LED</nombre>
+            <stock>2</stock>
+        </producto>
+    </categoria>
+</tienda>

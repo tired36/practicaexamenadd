@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Datos de conexión a la base de datos (se leen desde ConfiguracionXML.java) -->
+<config>
+    <driver>org.postgresql.Driver</driver>
+    <url>jdbc:postgresql://localhost:5433/bloodbowl</url>
+    <user>postgres1</user>
+    <password>postgres1</password>
+</config>

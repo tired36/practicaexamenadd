@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Datos de conexión para Ej09_ConfigXML. Cambia puerto/usuario/contraseña si los tuyos son otros. -->
+<config>
+    <driver>org.postgresql.Driver</driver>
+    <url>jdbc:postgresql://localhost:5433/academia</url>
+    <user>postgres1</user>
+    <password>postgres1</password>
+</config>

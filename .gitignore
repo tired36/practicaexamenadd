@@ -1,0 +1,7 @@
+# Ficheros que generan los ejercicios al ejecutarse
+salida/
+*.bin
+*.class
+out/
+T2_flujos/temperaturas.txt
+*.dat

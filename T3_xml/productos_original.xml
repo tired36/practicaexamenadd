@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<productos>
+    <producto id="1">
+        <nombre>Portátil Lenovo</nombre>
+        <categoria>Informática</categoria>
+        <precio>650.00</precio>
+        <stock>10</stock>
+    </producto>
+    <producto id="2">
+        <nombre>Ratón Logitech</nombre>
+        <categoria>Informática</categoria>
+        <precio>25.50</precio>
+        <stock>50</stock>
+    </producto>
+    <producto id="3">
+        <nombre>Televisor Samsung</nombre>
+        <categoria>Electrónica</categoria>
+        <precio>499.99</precio>
+        <stock>5</stock>
+    </producto>
+    <producto id="4">
+        <nombre>Auriculares Sony</nombre>
+        <categoria>Electrónica</categoria>
+        <precio>89.90</precio>
+        <stock>3</stock>
+    </producto>
+    <producto id="5">
+        <nombre>Silla Gaming</nombre>
+        <categoria>Hogar</categoria>
+        <precio>150.00</precio>
+        <stock>8</stock>
+    </producto>
+    <producto id="6">
+        <nombre>Lámpara LED</nombre>
+        <categoria>Hogar</categoria>
+        <precio>19.95</precio>
+        <stock>2</stock>
+    </producto>
+</productos>
